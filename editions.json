@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-11-29",
+   "weekday": "dom",
+   "weekday_long": "domingo",
+   "lead_headline": "Google vai exigir que agentes de IA usem servidores MCP, e não a API REST, para acessar os apps do Workspace",
+   "lead_url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 17,
+    "yt": 36
+   },
+   "ph_top": {
+    "name": "overads.io",
+    "url": "https://www.producthunt.com/products/overads-io",
+    "score": 313,
+    "tagline_pt": "Marketing e go-to-market que funcionam enquanto você dorme"
+   },
+   "ph_day": "28/11",
+   "yt_days": "28/11",
+   "ph_status": "final",
+   "url": "edicoes/2026-11-29.html",
+   "preview": "previews/2026-11-29.jpg"
+  },
+  {
    "date": "2026-11-28",
    "weekday": "sáb",
    "weekday_long": "sábado",
