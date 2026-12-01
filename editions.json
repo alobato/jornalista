@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-01",
+   "weekday": "ter",
+   "weekday_long": "terça-feira",
+   "lead_headline": "Anthropic divulga resultados matemáticos contra a criptografia de reticulados pós-quântica; especialistas dizem que, na prática, ela segue segura",
+   "lead_url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 23,
+    "yt": 45
+   },
+   "ph_top": {
+    "name": "Fere AI 2.0",
+    "url": "https://www.producthunt.com/products/fere-ai",
+    "score": 335,
+    "tagline_pt": "Escolha um agente de IA, coloque saldo e ele negocia por você 24/7"
+   },
+   "ph_day": "30/11",
+   "yt_days": "30/11",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-01.html",
+   "preview": "previews/2026-12-01.jpg"
+  },
+  {
    "date": "2026-11-30",
    "weekday": "seg",
    "weekday_long": "segunda-feira",
