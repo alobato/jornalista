@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-02",
+   "weekday": "qua",
+   "weekday_long": "quarta-feira",
+   "lead_headline": "Amazon lança o Ergo, seu primeiro modelo de pesos abertos: MoE de 1,1 trilhão de parâmetros focado em programação",
+   "lead_url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 23,
+    "yt": 42
+   },
+   "ph_top": {
+    "name": "Obvious",
+    "url": "https://www.producthunt.com/products/obvious",
+    "score": 343,
+    "tagline_pt": "Monte a fábrica de software dos seus sonhos"
+   },
+   "ph_day": "01/12",
+   "yt_days": "01/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-02.html",
+   "preview": "previews/2026-12-02.jpg"
+  },
+  {
    "date": "2026-12-01",
    "weekday": "ter",
    "weekday_long": "terça-feira",
