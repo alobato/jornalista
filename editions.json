@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-03",
+   "weekday": "qui",
+   "weekday_long": "quinta-feira",
+   "lead_headline": "Big techs pedem migração urgente para criptografia pós-quântica após alerta da NSA sobre avanços de IA",
+   "lead_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 19,
+    "yt": 46
+   },
+   "ph_top": {
+    "name": "Wellows 2.0",
+    "url": "https://www.producthunt.com/products/wellows-3",
+    "score": 348,
+    "tagline_pt": "Seja citado no ChatGPT e na IA do Google, e continue sendo citado"
+   },
+   "ph_day": "02/12",
+   "yt_days": "02/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-03.html",
+   "preview": "previews/2026-12-03.jpg"
+  },
+  {
    "date": "2026-12-02",
    "weekday": "qua",
    "weekday_long": "quarta-feira",
