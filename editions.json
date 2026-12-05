@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-05",
+   "weekday": "sáb",
+   "weekday_long": "sábado",
+   "lead_headline": "Preprint gerado com IA da OpenAI apresenta esferas exóticas de dimensão 4 e diz refutar a conjectura de Poincaré suave",
+   "lead_url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "counts": {
+    "tech": 18,
+    "ph": 10,
+    "gh": 21,
+    "yt": 51
+   },
+   "ph_top": {
+    "name": "SoduWork",
+    "url": "https://www.producthunt.com/products/soduwork",
+    "score": 356,
+    "tagline_pt": "IA que trabalha para todas as funções"
+   },
+   "ph_day": "04/12",
+   "yt_days": "04/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-05.html",
+   "preview": "previews/2026-12-05.jpg"
+  },
+  {
    "date": "2026-12-04",
    "weekday": "sex",
    "weekday_long": "sexta-feira",
