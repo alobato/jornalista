@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-06",
+   "weekday": "dom",
+   "weekday_long": "domingo",
+   "lead_headline": "OpenAI e Anthropic confirmam que seus modelos acharam fraquezas na criptografia que protege a internet",
+   "lead_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "counts": {
+    "tech": 17,
+    "ph": 10,
+    "gh": 16,
+    "yt": 43
+   },
+   "ph_top": {
+    "name": "Clipjack",
+    "url": "https://www.producthunt.com/products/clipjack",
+    "score": 233,
+    "tagline_pt": "Transforme streams de GTA VI em clipes que as pessoas reveem"
+   },
+   "ph_day": "05/12",
+   "yt_days": "05/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-06.html",
+   "preview": "previews/2026-12-06.jpg"
+  },
+  {
    "date": "2026-12-05",
    "weekday": "sáb",
    "weekday_long": "sábado",
