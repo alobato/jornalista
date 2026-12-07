@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-07",
+   "weekday": "seg",
+   "weekday_long": "segunda-feira",
+   "lead_headline": "OpenAI diz que uma IA refutou a conjectura de Poincaré suave em 4 dimensões, um problema centenário da topologia",
+   "lead_url": "https://www.nature.com/articles/d41586-026-03994-0",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 18,
+    "yt": 40
+   },
+   "ph_top": {
+    "name": "Mira",
+    "url": "https://www.producthunt.com/products/mirasim",
+    "score": 331,
+    "tagline_pt": "O espaço de trabalho com agentes para quem não para de lançar"
+   },
+   "ph_day": "06/12",
+   "yt_days": "06/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-07.html",
+   "preview": "previews/2026-12-07.jpg"
+  },
+  {
    "date": "2026-12-06",
    "weekday": "dom",
    "weekday_long": "domingo",
