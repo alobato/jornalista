@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-08",
+   "weekday": "ter",
+   "weekday_long": "terça-feira",
+   "lead_headline": "Matemático da Anthropic diz ter provado a conjectura abc e a de Vojta com ajuda do Claude",
+   "lead_url": "https://x.com/__alpoge__/status/2130080183470411888",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 12,
+    "yt": 44
+   },
+   "ph_top": {
+    "name": "Featurebase",
+    "url": "https://www.producthunt.com/products/featurebase",
+    "score": 264,
+    "tagline_pt": "Todas as suas ferramentas voltadas ao cliente em um só lugar"
+   },
+   "ph_day": "07/12",
+   "yt_days": "07/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-08.html",
+   "preview": "previews/2026-12-08.jpg"
+  },
+  {
    "date": "2026-12-07",
    "weekday": "seg",
    "weekday_long": "segunda-feira",
