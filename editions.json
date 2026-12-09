@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-09",
+   "weekday": "qua",
+   "weekday_long": "quarta-feira",
+   "lead_headline": "Anthropic proíbe usar o Claude para criar métodos de quebrar a criptografia mais usada",
+   "lead_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 18,
+    "yt": 41
+   },
+   "ph_top": {
+    "name": "Buffy by Freebuff",
+    "url": "https://www.producthunt.com/products/freebuff-2",
+    "score": 425,
+    "tagline_pt": "Seu assistente pessoal de IA 100% gratuito e ilimitado"
+   },
+   "ph_day": "08/12",
+   "yt_days": "08/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-09.html",
+   "preview": "previews/2026-12-09.jpg"
+  },
+  {
    "date": "2026-12-08",
    "weekday": "ter",
    "weekday_long": "terça-feira",
