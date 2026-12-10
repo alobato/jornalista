@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-10",
+   "weekday": "qui",
+   "weekday_long": "quinta-feira",
+   "lead_headline": "Falha NemesIIS no IIS da Microsoft já é explorada em massa horas depois da correção",
+   "lead_url": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 19,
+    "yt": 48
+   },
+   "ph_top": {
+    "name": "Solid",
+    "url": "https://www.producthunt.com/products/solid-3",
+    "score": 281,
+    "tagline_pt": "Autonomia máxima para o seu negócio."
+   },
+   "ph_day": "09/12",
+   "yt_days": "09/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-10.html",
+   "preview": "previews/2026-12-10.jpg"
+  },
+  {
    "date": "2026-12-09",
    "weekday": "qua",
    "weekday_long": "quarta-feira",
