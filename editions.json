@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-12",
+   "weekday": "sáb",
+   "weekday_long": "sábado",
+   "lead_headline": "OpenAI lança o GPT-6.3 Astra, novo modelo principal com \"modo persistente\" e áudio e vídeo nativos",
+   "lead_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 13,
+    "yt": 55
+   },
+   "ph_top": {
+    "name": "Claude Duet",
+    "url": "https://www.producthunt.com/products/claude",
+    "score": 367,
+    "tagline_pt": "Agente de IA proativo para o trabalho"
+   },
+   "ph_day": "11/12",
+   "yt_days": "11/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-12.html",
+   "preview": "previews/2026-12-12.jpg"
+  },
+  {
    "date": "2026-12-11",
    "weekday": "sex",
    "weekday_long": "sexta-feira",
