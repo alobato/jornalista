@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-14",
+   "weekday": "seg",
+   "weekday_long": "segunda-feira",
+   "lead_headline": "Falha no Azure Storage derruba serviços da Microsoft no mundo todo por cerca de 11 horas; causa foi uma atualização ruim, não ataque",
+   "lead_url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 16,
+    "yt": 45
+   },
+   "ph_top": {
+    "name": "SoftSync",
+    "url": "https://www.producthunt.com/products/softsync",
+    "score": 271,
+    "tagline_pt": "O CRM com IA, tudo em um, para crescer"
+   },
+   "ph_day": "13/12",
+   "yt_days": "13/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-14.html",
+   "preview": "previews/2026-12-14.jpg"
+  },
+  {
    "date": "2026-12-13",
    "weekday": "dom",
    "weekday_long": "domingo",
