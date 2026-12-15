@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-15",
+   "weekday": "ter",
+   "weekday_long": "terça-feira",
+   "lead_headline": "OpenAI lança o Skydive: o ChatGPT passa a ver e operar o Mac em tempo real, por voz ou texto",
+   "lead_url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 17,
+    "yt": 36
+   },
+   "ph_top": {
+    "name": "own.page 2.0",
+    "url": "https://www.producthunt.com/products/own-page",
+    "score": 418,
+    "tagline_pt": "Cole um link. A IA monta sua página de links em estilo bento para a bio"
+   },
+   "ph_day": "14/12",
+   "yt_days": "14/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-15.html",
+   "preview": "previews/2026-12-15.jpg"
+  },
+  {
    "date": "2026-12-14",
    "weekday": "seg",
    "weekday_long": "segunda-feira",
