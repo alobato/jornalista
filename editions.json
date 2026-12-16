@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-16",
+   "weekday": "qua",
+   "weekday_long": "quarta-feira",
+   "lead_headline": "Google lança o Lyria 4, modelo de música que planeja a canção antes de gerar e edita trechos e instrumentos isolados, e solta o Gemini Decision 2",
+   "lead_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "counts": {
+    "tech": 19,
+    "ph": 10,
+    "gh": 15,
+    "yt": 36
+   },
+   "ph_top": {
+    "name": "Karpo Land",
+    "url": "https://www.producthunt.com/products/karpo-land",
+    "score": 360,
+    "tagline_pt": "Um país das maravilhas para agentes conversarem, negociarem, construírem e brincarem."
+   },
+   "ph_day": "15/12",
+   "yt_days": "15/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-16.html",
+   "preview": "previews/2026-12-16.jpg"
+  },
+  {
    "date": "2026-12-15",
    "weekday": "ter",
    "weekday_long": "terça-feira",
