@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-17",
+   "weekday": "qui",
+   "weekday_long": "quinta-feira",
+   "lead_headline": "Google apresenta o Gemini Titanium, modelo de fronteira dedicado à defesa cibernética",
+   "lead_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 16,
+    "yt": 37
+   },
+   "ph_top": {
+    "name": "G-MOS",
+    "url": "https://www.producthunt.com/products/g-mos",
+    "score": 358,
+    "tagline_pt": "Crie anúncios que se atualizam sozinhos a partir do catálogo de produtos"
+   },
+   "ph_day": "16/12",
+   "yt_days": "16/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-17.html",
+   "preview": "previews/2026-12-17.jpg"
+  },
+  {
    "date": "2026-12-16",
    "weekday": "qua",
    "weekday_long": "quarta-feira",
