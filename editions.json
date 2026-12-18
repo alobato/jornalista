@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-18",
+   "weekday": "sex",
+   "weekday_long": "sexta-feira",
+   "lead_headline": "Google Busca passa a exigir login para ver resultados após a 3ª página",
+   "lead_url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 17,
+    "yt": 42
+   },
+   "ph_top": {
+    "name": "LayerPx",
+    "url": "https://www.producthunt.com/posts/layer-4",
+    "score": 543,
+    "tagline_pt": "De ideias bagunçadas a uma árvore de planos para trabalho solo ou em equipe"
+   },
+   "ph_day": "17/12",
+   "yt_days": "17/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-18.html",
+   "preview": "previews/2026-12-18.jpg"
+  },
+  {
    "date": "2026-12-17",
    "weekday": "qui",
    "weekday_long": "quinta-feira",
