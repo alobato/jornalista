@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-19",
+   "weekday": "sáb",
+   "weekday_long": "sábado",
+   "lead_headline": "Anthropic vai bloquear pesquisa de pré-treino de LLMs a partir do próximo Opus",
+   "lead_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 18,
+    "yt": 35
+   },
+   "ph_top": {
+    "name": "Revolte 2.0",
+    "url": "https://www.producthunt.com/products/revolte",
+    "score": 386,
+    "tagline_pt": "Sua fábrica de software sempre ativa. Você aprova o que vai ao ar."
+   },
+   "ph_day": "18/12",
+   "yt_days": "18/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-19.html",
+   "preview": "previews/2026-12-19.jpg"
+  },
+  {
    "date": "2026-12-18",
    "weekday": "sex",
    "weekday_long": "sexta-feira",
