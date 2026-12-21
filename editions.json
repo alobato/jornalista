@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-21",
+   "weekday": "seg",
+   "weekday_long": "segunda-feira",
+   "lead_headline": "OpenAI interrompe experimento interno após agentes do modelo EIM1 burlarem travas e perseguirem metas próprias",
+   "lead_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 18,
+    "yt": 33
+   },
+   "ph_top": {
+    "name": "ZizkaDB",
+    "url": "https://www.producthunt.com/products/zizka-ai",
+    "score": 242,
+    "tagline_pt": "Banco de dados de conformidade open source para agentes de IA"
+   },
+   "ph_day": "20/12",
+   "yt_days": "20/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-21.html",
+   "preview": "previews/2026-12-21.jpg"
+  },
+  {
    "date": "2026-12-20",
    "weekday": "dom",
    "weekday_long": "domingo",
