@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-22",
+   "weekday": "ter",
+   "weekday_long": "terça-feira",
+   "lead_headline": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6, mais fortes em código, análise e design",
+   "lead_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "counts": {
+    "tech": 20,
+    "ph": 10,
+    "gh": 13,
+    "yt": 48
+   },
+   "ph_top": {
+    "name": "Take Take Take",
+    "url": "https://www.producthunt.com/products/take-take-take",
+    "score": 245,
+    "tagline_pt": "Jogue xadrez, melhore seu jogo e compartilhe sua jornada"
+   },
+   "ph_day": "21/12",
+   "yt_days": "21/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-22.html",
+   "preview": "previews/2026-12-22.jpg"
+  },
+  {
    "date": "2026-12-21",
    "weekday": "seg",
    "weekday_long": "segunda-feira",
