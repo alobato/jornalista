@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-25",
+   "weekday": "sex",
+   "weekday_long": "sexta-feira",
+   "lead_headline": "Justiça holandesa manda a Meta suspender a venda de óculos inteligentes nos Países Baixos",
+   "lead_url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+   "counts": {
+    "tech": 18,
+    "ph": 10,
+    "gh": 19,
+    "yt": 32
+   },
+   "ph_top": {
+    "name": "21st",
+    "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+    "score": 254,
+    "tagline_pt": "Ensine ao seu agente de programação o seu gosto de design"
+   },
+   "ph_day": "24/12",
+   "yt_days": "24/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-25.html",
+   "preview": "previews/2026-12-25.jpg"
+  },
+  {
    "date": "2026-12-24",
    "weekday": "qui",
    "weekday_long": "quinta-feira",
