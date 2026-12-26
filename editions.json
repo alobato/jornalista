@@ -1,6 +1,30 @@
 {
  "editions": [
   {
+   "date": "2026-12-26",
+   "weekday": "sáb",
+   "weekday_long": "sábado",
+   "lead_headline": "Coinbase confirma que falha no processamento de depósitos foi explorada para roubar dinheiro da empresa",
+   "lead_url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+   "counts": {
+    "tech": 19,
+    "ph": 10,
+    "gh": 18,
+    "yt": 40
+   },
+   "ph_top": {
+    "name": "Pushary for Partners",
+    "url": "https://www.producthunt.com/products/pushary",
+    "score": 229,
+    "tagline_pt": "Traga os usuários de volta quando seu agente de IA precisar do OK deles"
+   },
+   "ph_day": "25/12",
+   "yt_days": "25/12",
+   "ph_status": "final",
+   "url": "edicoes/2026-12-26.html",
+   "preview": "previews/2026-12-26.jpg"
+  },
+  {
    "date": "2026-12-25",
    "weekday": "sex",
    "weekday_long": "sexta-feira",
